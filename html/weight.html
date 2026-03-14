@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+</head>
+<body>
+    <h1>Unit Converter</h1>
+    <form method="post" action="postweight">
+        <p>
+            Enter the weight to convert <br />
+            <input name="value" />
+        </p>
+        <p>
+            Unit to convert from <br />
+            <select name="convertfrom">
+                <option value="" selected disabled></option>
+                <option>milligram</option>
+                <option>gram</option>
+                <option>kilogram</option>
+                <option>ounce</option>
+                <option>inch</option>
+                <option>pound</option>
+            </select>
+        </p>
+        <p>
+            Unit to convert to <br />
+                               <select name="converto">
+                                   <option value="" selected disabled></option>
+                                   <option>milligram</option>
+                                   <option>gram</option>
+                                   <option>kilogram</option>
+                                   <option>ounce</option>
+                                   <option>inch</option>
+                                   <option>pound</option>
+                               </select>
+        </p>
+        <input type="submit" value="Convert" />
+    </form>
+</body>
+</html>
